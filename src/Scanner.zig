@@ -16,10 +16,10 @@
 
 const std = @import("std");
 const assert = std.debug.assert;
+const math = std.math;
 const mem = std.mem;
 const Allocator = mem.Allocator;
 const testing = std.testing;
-const math = std.math;
 
 const stdx = @import("stdx");
 

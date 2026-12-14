@@ -16,7 +16,7 @@ makes key order canonical in both the tree and the output.
 ## Environment
 
 Zig 0.17. The flake is the tool contract, from `baskingspot/nix`: `nix develop`
-provides Zig, `ziglint-0-17`, `baskingspot-lint`, the docs tools, and the base
+provides Zig, `ziglint`, `baskingspot-lint`, the docs tools, and the base
 tools, and nothing comes from the system PATH. The justfile is the command
 interface: `just test`, `just check`, `just lint`, `just ci`. Run `just fmt`
 before you commit. CI runs `just ci` on the default shell.
@@ -38,7 +38,7 @@ run with `just test`. A snippet in the guide that does not build is a bug.
 - Commit messages are one line, `area: summary`, and every commit is signed.
   Do not rewrite pushed history.
 - Gate commands on their exit codes, and claim only what you ran.
-- Format with `zig fmt`; lint with `ziglint` and `baskingspot-lint`, which runs
+- Format with `ziglint fmt`; lint with `ziglint` and `baskingspot-lint`, which runs
   the org's shared ast-grep rules. `just fmt` formats and `just lint` lints.
 - Constructors are named, never a bare `.{}`: a type either carries a
   `pub const init`/`empty`/`zero` with the defaults spelled out, or a

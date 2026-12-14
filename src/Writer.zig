@@ -2,11 +2,13 @@
 
 const std = @import("std");
 const Io = std.Io;
+
+const root = @import("root.zig");
+const Dict = root.Dict;
+const Value = root.Value;
+
 /// What a write can fail with: the sink's error, and nothing else.
 pub const Error = Io.Writer.Error;
-const root = @import("root.zig");
-const Value = root.Value;
-const Dict = root.Dict;
 
 const Writer = @This();
 

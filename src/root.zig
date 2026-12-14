@@ -5,10 +5,10 @@
 //! strings are slices into the input, and the input must outlive the tree.
 
 const std = @import("std");
-const Io = std.Io;
-const testing = std.testing;
-const Allocator = std.mem.Allocator;
 const ArenaAllocator = std.heap.ArenaAllocator;
+const Io = std.Io;
+const Allocator = std.mem.Allocator;
+const testing = std.testing;
 
 const btree = @import("stdx").btree;
 
