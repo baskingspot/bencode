@@ -64,8 +64,9 @@ exe.root_module.addImport("bencode", bencode.module("bencode"));
 just ci
 ```
 
-`nix develop` provides the toolchain and the site tools. `just` lists the
-recipes, and `just ci` runs what CI runs: the tests, lint, and the site build.
+Direnv loads the dev shell from `.envrc`, which provides the toolchain and the
+site tools. `just` lists the recipes, and `just ci` runs what CI runs: the
+tests, lint, and the site build.
 `just guide` serves the guide with live reload, and `just doc` builds the
 whole site into `zig-out/site/bencode/`.
 

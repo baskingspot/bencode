@@ -15,11 +15,13 @@ makes key order canonical in both the tree and the output.
 
 ## Environment
 
-Zig 0.17. The flake is the tool contract, from `baskingspot/nix`: `nix develop`
-provides Zig, `ziglint`, `baskingspot-lint`, the docs tools, and the base
-tools, and nothing comes from the system PATH. The justfile is the command
-interface: `just test`, `just check`, `just lint`, `just ci`. Run `just fmt`
-before you commit. CI runs `just ci` on the default shell.
+Zig 0.17. The flake is the tool contract, from `baskingspot/nix`: direnv loads
+the dev shell from `.envrc`, which provides Zig, `ziglint`, `baskingspot-lint`,
+the docs tools, and the base tools, and nothing comes from the system PATH. The
+shell is already in it, so run commands directly. For another directory's dev
+shell, use `direnv exec <dir> <command>`. The justfile is the command interface:
+`just test`, `just check`, `just lint`, `just ci`. Run `just fmt` before you
+commit. CI runs `just ci` on the default shell.
 
 Tests run under testingx, the org's test runner, a lazy dependency. Every
 `addTest` carries `.test_runner = .{ .path = dep.path("src/runner.zig"), .mode = .simple }`;
