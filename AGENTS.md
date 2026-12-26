@@ -52,8 +52,6 @@ run with `just test`. A snippet in the guide that does not build is a bug.
   between its doc comment and its declaration.
 - This repo's GitHub settings come from `baskingspot/.github`, with
   `just settings`. Do not change them by hand.
-- To graduate the project, follow the `baskingspot-new-repo` skill: logos, a
-  real README, and the audit passing.
 
 ## Scanner and reader
 
