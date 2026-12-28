@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .stdx = .{
-            .url = "https://baskingspot.dev/stdx/v0.11.0.tar.gz",
-            .hash = "stdx-0.11.0-CcWegjHbGAAN1ghNnJlXKWPI3Hv_2E1Tk9AUE9uJIuUR",
+            .url = "https://baskingspot.dev/stdx/v0.12.0.tar.gz",
+            .hash = "stdx-0.12.0-CcWegndgGQDZk_VjaOmxKS6jw5rpVBkYNQLCpg3EDOV7",
         },
         .testingx = .{
             .url = "https://baskingspot.dev/testingx/v0.6.0.tar.gz",
