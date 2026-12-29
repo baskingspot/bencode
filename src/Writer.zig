@@ -3,9 +3,9 @@
 const std = @import("std");
 const Io = std.Io;
 
-const root = @import("root.zig");
-const Dict = root.Dict;
-const Value = root.Value;
+const value_mod = @import("value.zig");
+const Dict = value_mod.Dict;
+const Value = value_mod.Value;
 
 /// What a write can fail with: the sink's error, and nothing else.
 pub const Error = Io.Writer.Error;
